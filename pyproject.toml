@@ -1,0 +1,6 @@
+[project]
+name = "pantry"
+version = "0.1.0"
+description = "Invented sample code for testing the Shrike pull request reviewer"
+requires-python = ">=3.12"
+dependencies = []
